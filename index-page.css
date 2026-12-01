@@ -47,6 +47,8 @@ ul{list-style-type: none}
 /* 1. 把真正的 input 隱藏起來，眼不見為淨 */
 #toc-toggle {display: none;}
 #toc {display: none;}
+#t-toggle {display: none;}
+
 /* 2. 設定 label 的游標樣式 */
 .toggle-btn {cursor: pointer;font-size: 0.9rem;font-weight: normal;color: #28880b;}
 
@@ -58,6 +60,9 @@ ul{list-style-type: none}
 
 #toc ~ .toc-header .toggle-btn::after {content: "[顯示]";}
 #toc ~ .toc-list {display: none;}
+
+#t-toggle ~ .toc-header .toggle-btn::after {content: "[顯示]";}
+#t-toggle ~ .toc-list {display: none;}
 /* 狀況 B：當 input 被勾選時（顯示狀態） */
 #toc-toggle:checked ~ .toc-header .toggle-btn::after {content: "[隱藏]";}
 #toc-toggle:checked ~ .toc-list {display: block;}
@@ -65,3 +70,5 @@ ul{list-style-type: none}
 #toc:checked ~ .toc-header .toggle-btn::after {content: "[隱藏]";}
 #toc:checked ~ .toc-list {display: block;}
 
+#t-toggle:checked ~ .toc-header .toggle-btn::after {content: "[隱藏]";}
+#t-toggle:checked ~ .toc-list {display: block;}

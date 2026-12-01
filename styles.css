@@ -87,8 +87,10 @@ label {padding: 10px 20px;background: #eee;cursor: pointer;display: inline-block
 /*查看細項*/
 .toggle-input {display: none;}
 .toggle-label {display: block;background: #333;color: #fff;padding: 8px 12px;cursor: pointer;border-radius: 4px;text-align: center;}
-.toggle-content {max-height: 0;overflow: hidden;transition: max-height 0.3s ease;background: #eee;padding: 0 10px;}
-.toggle-input:checked ~ .toggle-content {max-height: 20rem; padding: 10px;overflow-y: scroll;height: 100vh;}
+.toggle-content {max-height: 0;overflow: hidden;transition: max-height 0.3s ease;background: #eaf6fd;padding: 0 10px;}
+.toggle-input:checked ~ .toggle-content {max-height: 35rem; padding:0 12rem;overflow-y: scroll;height: 100vh;}
+@media(max-width:700px)
+{.toggle-input:checked ~ .toggle-content {max-height: 35rem; padding: 10px;overflow-y: scroll;height: 100vh;}}
 body::-webkit-scrollbar {width: 10px;}
 body::-webkit-scrollbar-thumb {background: rgba(160, 200, 218, 0.41);}
 body::-webkit-scrollbar-track {background: rgba(56, 104, 116, 0);}
